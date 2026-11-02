@@ -8,7 +8,10 @@ provided; no extra paper. Source: [instructor Teams notice](../resources/2026-20
 
 Prepare with the [study guide](../exams/midterm-preparation.md) and
 [Lab review + timed practice](https://akdenizos.org/lab/cse-481/midterm-review.html).
-Study W5–W6 economics slides; exact topic distribution is unannounced.
+Start with the [cash-flow path](https://akdenizos.org/lab/cse-481/cash-flow-path.html):
+timeline → table → timing shifts → uneven/composite flows → software scenarios.
+[Lecture notes](../resources/2026-2027-fall/lecture-cash-flow-notes.md) explain the
+source emphasis. Exact topic distribution is unannounced.
 See [exams/README.md](../exams/README.md).
 
 ---

@@ -9,31 +9,63 @@ terms will be provided. No extra paper will be provided. Practise compact workin
 The announcement does not specify the date, exact topic distribution, calculator
 model restrictions, or permission to bring your own notes.
 
-## Study priorities based on the available slides
+## Start from zero: the study path
 
-Start here without assuming prior study. Learn the W5 concepts first, then cash-flow
-timelines and W6 table factors, then attempt the timed test. The priorities below
-are a study recommendation based on the slides, not an official scope announcement.
+The [cash-flow lecture notes](../resources/2026-2027-fall/lecture-cash-flow-notes.md)
+identify the instructor's repeated emphasis: read the factor table, place payments
+correctly, and translate a computer-engineering scenario into signed cash flows.
+Use this order; you do not need to finish the trading or agent lessons first.
+The sequence is a study recommendation, not a guaranteed question distribution.
 
-1. **W5 concepts and costs:** [analysis slides](../resources/2026-2027-fall/week-05-engineering-economics-analysis.pdf)
-   pp. 2–23; [computer-engineering examples](../resources/2026-2027-fall/week-05-engineering-economics-computer-engineers.pdf)
-   pp. 3–13. Life cycle; market, technical and economic feasibility; fixed/variable,
-   recurring/non-recurring, sunk/opportunity costs. Sunk costs are excluded from
-   today's choice; opportunity cost is the value of the best forgone alternative.
-   Fixed and recurring describe different dimensions: an annual licence can be both.
-2. **W5 money over time:** analysis pp. 24–45; computer-engineering examples pp. 14–20.
-   Cash-flow signs, period-end convention, principal, interest, simple versus compound
-   interest. Simple payback = investment / constant annual net savings; it ignores
-   discounting and later cash flows. Cloud/server break-even in the example is
-   40,000 / (0.01 − 0.002) = 5,000,000 requests for a common cost horizon.
-3. **W6 equivalence:** [slides](../resources/2026-2027-fall/week-06-economic-equivalence.pdf)
-   pp. 3–25 single payments; pp. 27–51 equal series; pp. 53–69 uneven series.
-   Bring every cash flow to a common date at the stated rate. Know which factor
-   column to use and where its result lies on the timeline.
-4. **Earlier material:** W1–W3 slides, backtest pitfalls, harness roles and the seven
-   distinctions in project brief §38 remain useful revision. Their share of the
-   seven exam questions has not been announced. A project learning objective is
-   not a confirmed exam question.
+1. **Cash-flow language and timeline.** Learn P (single present amount), F (single
+   future amount), A (equal amount each period), i and n. Draw receipts positive,
+   disbursements negative. Mark the requested target date. W6 pp. 3–17;
+   recording 00:26–02:56 and 23:25–25:00.
+2. **Read all six table columns.** Wanted/given → rate → n row → factor → multiply.
+   Practise F/P, P/F, F/A, A/F, P/A and A/P. Derivation memorization is not the
+   instructor's focus. W6 pp. 18–36; recording 03:54–13:30. A factor table is
+   promised, **not a separate formula sheet** (17:04).
+3. **Timing and shifted payments.** Count arrows, not just the last year number.
+   P/A lies one period before the first A; F/A lies at the last A. Practise year
+   beginning versus year end, and a first repayment at the end of year 2.
+   W6 pp. 37–51; recording 14:10–16:12 and 19:27–20:35.
+4. **Uneven/composite flows.** Move all flows to one date, preserving signs. At an
+   intermediate target such as t=4, compound earlier flows and discount later
+   ones. For an unknown A, combine known amounts at one date before choosing A/F
+   or A/P. W6 pp. 53–69; recording 17:29–18:27 and 21:10–24:25.
+5. **Software-company decisions.** Turn cloud/API/LLM costs and revenues into a
+   timeline. Compare alternatives over the same horizon and at the same rate;
+   for equal service/benefits choose the lower equivalent cost. Recording
+   24:25–25:00 and 27:38–29:06. Review W5 costs and feasibility for the scenario.
+6. **Timed practice.** Solve seven multiple-choice questions in 40 minutes; review
+   wrong factor, wrong date and wrong sign separately.
+
+[Open the beginner cash-flow path](https://akdenizos.org/lab/cse-481/cash-flow-path.html).
+Each step has a worked example and a self-check before the timed mock.
+
+## Supporting topics and scope limits
+
+- **W5:** [analysis slides](../resources/2026-2027-fall/week-05-engineering-economics-analysis.pdf)
+  and [computer-engineering examples](../resources/2026-2027-fall/week-05-engineering-economics-computer-engineers.pdf):
+  feasibility, life cycle, fixed/variable, recurring/non-recurring, sunk/opportunity
+  costs, simple/compound interest and simple payback. These support interpreting
+  scenarios; simple payback is not discounted capital recovery.
+- **Arithmetic/geometric gradients:** at 25:00–26:49 the lecturer places them in a
+  possible later lesson, possibly after the midterm. Lower priority unless a
+  subsequent class confirms them. This is not a definitive exclusion.
+- **W1–W3 trading, indicators and harness/brief §38:** supplementary revision.
+  This excerpt does not single them out as the exam's focus, and does not rule
+  them out. “LLM company” in a scenario does not mean an architecture question.
+- Detailed NPV/IRR/MIRR and other book extensions are not established as midterm
+  topics by this excerpt. Comparing present equivalent values remains central.
+
+## Which exam instructions apply?
+
+The recording's 26:49–28:22 discussion mentions roughly 30 minutes and around
+three mathematical problems alongside test questions. Use the later Teams notice
+for the final format: **7 multiple-choice questions / 40 minutes**. There is no
+confirmed quota of three calculation questions. The lecture supplies study focus;
+the notice supplies the exam rules.
 
 ## Interest table: choose the column before calculating
 
@@ -65,9 +97,9 @@ Examples checked independently (table rounding can change the last digits):
 - W6 p. 68: 25,000(P/F,10%,1) + 3,000(P/F,10%,2) +
   5,000(P/F,10%,4) = 28,621.68.
 
-Arithmetic/geometric gradients are listed on W6 p. 17, but the worked teaching
-sections cover single, equal and uneven flows. Detailed NPV/IRR/MIRR and other
-book extensions on the Lab are not established as midterm topics by this batch.
+For problem interpretation, use the period stated in the question. The transcript
+sometimes mixes monthly and annual wording; do not combine a yearly rate with a
+monthly payment count without converting the rate.
 
 ## Compact English ↔ Turkish vocabulary
 

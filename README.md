@@ -13,7 +13,8 @@ The 2026-2027 course is **BIST 100 financial analytics with Python and MCP AI
 agents**: market data → indicators → support/resistance → backtest → AI agent. The
 **Weeks 5–6 cover engineering economics and economic equivalence:** feasibility,
 costs, interest and cash-flow comparison. Start with the
-[midterm study guide](exams/midterm-preparation.md). The
+[beginner cash-flow path](https://akdenizos.org/lab/cse-481/cash-flow-path.html)
+and [midterm study guide](exams/midterm-preparation.md). The
 official syllabus's economics topics are kept in
 [`syllabus-topics.md`](syllabus-topics.md) as written-exam background.
 

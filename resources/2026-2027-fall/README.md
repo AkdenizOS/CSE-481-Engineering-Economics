@@ -18,3 +18,6 @@ covers economic equivalence and factor tables. Both are part of the material use
 in the [midterm study guide](../../exams/midterm-preparation.md).
 
 See the [midterm announcement](midterm-announcement.md) for the exam rules.
+
+[Cash-flow lecture notes](lecture-cash-flow-notes.md) provide timestamped teaching
+emphasis and distinguish the lecture discussion from the exam notice.
