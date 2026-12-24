@@ -1,0 +1,289 @@
+{
+ "lead": "Nakit akışından backtest'e: etkileşimli dersler, slaytlar ve vize hazırlığı.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=cash-flow-path"
+ },
+ "parts": [
+  {
+   "title": "Vize çalışma yolu",
+   "note": "Nakit akışı, faiz tablosu ve vize provası",
+   "items": [
+    {
+     "slug": "cash-flow-path",
+     "title": "Sıfırdan: nakit akışı, faiz tablosu ve senaryo çözümü",
+     "lecture": "W6 · ders kaydı",
+     "min": 58,
+     "desc": "Verilen/aranan, altı tablo faktörü, yıl başı ve ertelenmiş taksitler, t=4 eşdeğeri, karışık akışlar ve yazılım şirketi kararları.",
+     "tags": [
+      "Buradan başla",
+      "Çözümlü örnekler"
+     ]
+    },
+    {
+     "slug": "midterm-review",
+     "title": "Vize provası: 7 soru, 40 dakika ve faiz tablosu",
+     "lecture": "W5–W6 + ek tekrar",
+     "min": 120,
+     "desc": "W5 maliyetler, W6 ekonomik eşdeğerlik, altı faiz faktörü, kavram tekrarı ve çözümleri sonunda açılan 7 soruluk 40 dakikalık deneme.",
+     "tags": [
+      "Vize öncesi"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Veri ve göstergeler",
+   "note": "OHLCV, support/resistance ve teknik göstergeler",
+   "items": [
+    {
+     "slug": "bist-ohlcv",
+     "title": "BIST 100, OHLCV ve candlestick",
+     "lecture": "W1",
+     "min": 57,
+     "desc": "Dersin data → rules → signals → backtest hattı, yfinance ile veri, OHLCV ve candle okuma, Close ile Adj Close, compounding ve buy-and-hold.",
+     "tags": [
+      "Mini Lab",
+      "Quiz"
+     ]
+    },
+    {
+     "slug": "support-resistance",
+     "title": "Support ve resistance",
+     "lecture": "W1",
+     "min": 50,
+     "desc": "Pivot High/Low, center=True ile gelen look-ahead, yakın fiyatları cluster'lamak, tolerance ve strength score, MCP tool olarak S/R.",
+     "tags": [
+      "Mini Lab"
+     ]
+    },
+    {
+     "slug": "indicators-core",
+     "title": "Teknik göstergeler I: SMA, EMA, RSI, MACD, volume",
+     "lecture": "W1 + W3",
+     "min": 50,
+     "desc": "Gösterge grupları, lag ve noise, Wilder smoothing ile RSI'yı elle hesaplamak, RSI'dan event'e, MACD ve volume teyidi.",
+     "tags": [
+      "Quiz"
+     ]
+    },
+    {
+     "slug": "indicators-volatility-trend",
+     "title": "Teknik göstergeler II: Bollinger, ATR, KAMA, Supertrend, Ichimoku",
+     "lecture": "W3",
+     "min": 51,
+     "desc": "Bollinger band touch, True Range ve ATR, Efficiency Ratio ile KAMA, Supertrend çizgisi, Ichimoku Cloud'un 26 bar kayması.",
+     "tags": [
+      "Proje brief"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Strateji ve backtest",
+   "note": "Sinyal, stop, dört strateji ve time series",
+   "items": [
+    {
+     "slug": "rules-backtest",
+     "title": "Kuraldan sinyale, sinyalden backtest'e",
+     "lecture": "W1 + W4",
+     "min": 58,
+     "desc": "Vectorised backtest, shift(1) ve look-ahead bias kataloğu, benchmark, win rate, profit factor, max drawdown, Sharpe ratio.",
+     "tags": [
+      "Quiz",
+      "Mini Lab"
+     ]
+    },
+    {
+     "slug": "trade-management",
+     "title": "Trade management: stop, R ve trailing stop",
+     "lecture": "W3",
+     "min": 61,
+     "desc": "Initial stop, R birimi, +1R activation, trailing stop, positive skew, expectancy ve break-even win rate, ATR stop ve position sizing.",
+     "tags": [
+      "Quiz",
+      "W3 slaytları"
+     ]
+    },
+    {
+     "slug": "four-strategies",
+     "title": "Dört strateji, tek çerçeve",
+     "lecture": "W3",
+     "min": 63,
+     "desc": "Volume Bubbles, Liquidity Swings, S/R Channels ve Dual-Phase Reversal sekiz soruluk aynı çerçeveyle; aynı strateji neden her hissede çalışmaz.",
+     "tags": [
+      "W3 slaytları"
+     ]
+    },
+    {
+     "slug": "time-series-patterns",
+     "title": "Pandas ile time series ve weekday pattern'leri",
+     "lecture": "W5–W6",
+     "min": 62,
+     "desc": "Daily return, rolling pencereler, groupby ile weekday tablosu, ISO week pivot_table, time-based split ve multiple testing.",
+     "tags": [
+      "Scenario 2"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Agent ve araştırma",
+   "note": "Agentic harness, MCP ve araştırma senaryoları",
+   "items": [
+    {
+     "slug": "harness-mcp",
+     "title": "Agentic harness ve MCP",
+     "lecture": "W2",
+     "min": 53,
+     "desc": "Harness'ın state'leri ve tool izinleri, memory türleri, evidence bundle, data quality ve risk gate, human review ve replay.",
+     "tags": [
+      "Proje brief"
+     ]
+    },
+    {
+     "slug": "scenarios-fundamentals",
+     "title": "Dört araştırma senaryosu ve fundamentals",
+     "lecture": "W1–W2",
+     "min": 55,
+     "desc": "Sector lag score, event sayımı, point-in-time fundamentals ve disclosure date, açıklama sonrası fiyat, fundamental ve combined score.",
+     "tags": [
+      "Proje brief"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Mühendislik ekonomisi",
+   "note": "Time value of money, NPV ve IRR",
+   "items": [
+    {
+     "slug": "engineering-economics-tvm",
+     "title": "Engineering economics: time value of money, NPV, IRR",
+     "lecture": "W5–W6 + kitap",
+     "min": 67,
+     "desc": "Cash flow diagram, compound interest, annuity ve gradient, nominal ve effective rate, MARR, NPV, IRR, MIRR, alternatif karşılaştırma.",
+     "tags": [
+      "W5–W6 temelleri",
+      "Kitap uzantıları"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Finale hazırlık",
+   "note": "Final çalışma dersi",
+   "items": [
+    {
+     "slug": "final-review",
+     "title": "Final çalışma dersi",
+     "lecture": "Final",
+     "min": 63,
+     "desc": "Nakit akışını ortak tarihe taşı, alternatifleri karşılaştır ve kararını gerekçelendir."
+    }
+   ]
+  },
+  {
+   "title": "Haftalık notlar",
+   "note": "İçeriği yazılmış haftaların kavramları (İngilizce)",
+   "items": [
+    {
+     "title": "1 · BIST 100 and Yahoo Finance",
+     "file": "weeks/01-bist-100-and-yahoo-finance.md"
+    },
+    {
+     "title": "2 · Algorithmic Trading and the Agentic Harness",
+     "file": "weeks/02-algorithmic-trading-and-agentic-harness.md"
+    },
+    {
+     "title": "3 · Technical Indicators",
+     "file": "weeks/03-technical-indicators.md"
+    },
+    {
+     "title": "4 · Backtesting Strategies",
+     "file": "weeks/04-backtesting-strategies.md"
+    },
+    {
+     "title": "5 · Engineering Economics Concepts",
+     "file": "weeks/05-time-series-with-pandas.md"
+    },
+    {
+     "title": "9 · Engineering Economics Concepts",
+     "file": "weeks/09-engineering-economics-concepts.md"
+    },
+    {
+     "title": "10 · Fundamental Analysis and Valuation",
+     "file": "weeks/10-fundamental-analysis-and-valuation.md"
+    },
+    {
+     "title": "12 · MCP AI Agent",
+     "file": "weeks/12-mcp-ai-agent.md"
+    }
+   ]
+  },
+  {
+   "title": "Slaytlar",
+   "note": "2026–2027 güz slaytları ve proje",
+   "items": [
+    {
+     "title": "W1 · BIST, Python ve MCP",
+     "file": "resources/2026-2027-fall/week-01-bist-python-mcp.pdf"
+    },
+    {
+     "title": "W2 · Agentic harness",
+     "file": "resources/2026-2027-fall/week-02-agentic-harness.pdf"
+    },
+    {
+     "title": "W3 · BIST trading strategies",
+     "file": "resources/2026-2027-fall/week-03-bist-trading-strategies.pdf"
+    },
+    {
+     "title": "W5 · Engineering economics analysis",
+     "file": "resources/2026-2027-fall/week-05-engineering-economics-analysis.pdf"
+    },
+    {
+     "title": "W5 · Engineering economics for computer engineers",
+     "file": "resources/2026-2027-fall/week-05-engineering-economics-computer-engineers.pdf"
+    },
+    {
+     "title": "W6 · Economic equivalence",
+     "file": "resources/2026-2027-fall/week-06-economic-equivalence.pdf"
+    },
+    {
+     "title": "W7 · Economic equivalence (2)",
+     "file": "resources/2026-2027-fall/week_7- Economic Equivalence (2) - Kopya.pdf"
+    },
+    {
+     "title": "W8 · Money management",
+     "file": "resources/2026-2027-fall/week_8- Money Management.pdf"
+    },
+    {
+     "title": "W9 · Money management (2)",
+     "file": "resources/2026-2027-fall/week_9- Money Management (2).pdf"
+    },
+    {
+     "title": "Dönem projesi",
+     "file": "resources/2026-2027-fall/term-project-brief.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Sınav hazırlığı",
+   "note": "Vize hazırlığı ve nakit akışı notları",
+   "items": [
+    {
+     "title": "Vize hazırlığı",
+     "file": "exams/midterm-preparation.md"
+    },
+    {
+     "title": "Nakit akışı ders notları",
+     "file": "resources/2026-2027-fall/lecture-cash-flow-notes.md"
+    },
+    {
+     "title": "BIST quiz'i",
+     "file": "resources/2026-2027-fall/quiz-bist-algo-trading-challenge.pdf"
+    }
+   ]
+  }
+ ]
+}
