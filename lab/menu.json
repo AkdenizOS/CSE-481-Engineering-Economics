@@ -6,35 +6,9 @@
  },
  "parts": [
   {
-   "title": "Vize çalışma yolu",
-   "note": "Nakit akışı, faiz tablosu ve vize provası",
-   "items": [
-    {
-     "slug": "cash-flow-path",
-     "title": "Sıfırdan: nakit akışı, faiz tablosu ve senaryo çözümü",
-     "lecture": "W6 · ders kaydı",
-     "min": 58,
-     "desc": "Verilen/aranan, altı tablo faktörü, yıl başı ve ertelenmiş taksitler, t=4 eşdeğeri, karışık akışlar ve yazılım şirketi kararları.",
-     "tags": [
-      "Buradan başla",
-      "Çözümlü örnekler"
-     ]
-    },
-    {
-     "slug": "midterm-review",
-     "title": "Vize provası: 7 soru, 40 dakika ve faiz tablosu",
-     "lecture": "W5–W6 + ek tekrar",
-     "min": 120,
-     "desc": "W5 maliyetler, W6 ekonomik eşdeğerlik, altı faiz faktörü, kavram tekrarı ve çözümleri sonunda açılan 7 soruluk 40 dakikalık deneme.",
-     "tags": [
-      "Vize öncesi"
-     ]
-    }
-   ]
-  },
-  {
    "title": "Veri ve göstergeler",
    "note": "OHLCV, support/resistance ve teknik göstergeler",
+   "exam": "vize",
    "items": [
     {
      "slug": "bist-ohlcv",
@@ -82,6 +56,7 @@
   {
    "title": "Strateji ve backtest",
    "note": "Sinyal, stop, dört strateji ve time series",
+   "exam": "vize",
    "items": [
     {
      "slug": "rules-backtest",
@@ -130,6 +105,7 @@
   {
    "title": "Agent ve araştırma",
    "note": "Agentic harness, MCP ve araştırma senaryoları",
+   "exam": "vize",
    "items": [
     {
      "slug": "harness-mcp",
@@ -155,8 +131,20 @@
   },
   {
    "title": "Mühendislik ekonomisi",
-   "note": "Time value of money, NPV ve IRR",
+   "note": "Nakit akışı, faiz tablosu, NPV ve IRR",
+   "exam": "vize",
    "items": [
+    {
+     "slug": "cash-flow-path",
+     "title": "Sıfırdan: nakit akışı, faiz tablosu ve senaryo çözümü",
+     "lecture": "W6 · ders kaydı",
+     "min": 58,
+     "desc": "Verilen/aranan, altı tablo faktörü, yıl başı ve ertelenmiş taksitler, t=4 eşdeğeri, karışık akışlar ve yazılım şirketi kararları.",
+     "tags": [
+      "Buradan başla",
+      "Çözümlü örnekler"
+     ]
+    },
     {
      "slug": "engineering-economics-tvm",
      "title": "Engineering economics: time value of money, NPV, IRR",
@@ -167,12 +155,57 @@
       "W5–W6 temelleri",
       "Kitap uzantıları"
      ]
+    },
+    {
+     "title": "Nakit akışı ders notları",
+     "file": "resources/2026-2027-fall/lecture-cash-flow-notes.md"
     }
    ]
   },
   {
-   "title": "Finale hazırlık",
+   "title": "Vize sınavı",
+   "note": "Vize provası, çalışma rehberi ve quiz",
+   "exam": "vize",
+   "items": [
+    {
+     "slug": "midterm-review",
+     "title": "Vize provası: 7 soru, 40 dakika ve faiz tablosu",
+     "lecture": "W5–W6 + ek tekrar",
+     "min": 120,
+     "desc": "W5 maliyetler, W6 ekonomik eşdeğerlik, altı faiz faktörü, kavram tekrarı ve çözümleri sonunda açılan 7 soruluk 40 dakikalık deneme.",
+     "tags": [
+      "Vize öncesi"
+     ]
+    },
+    {
+     "title": "Vize hazırlığı",
+     "file": "exams/midterm-preparation.md"
+    },
+    {
+     "title": "BIST quiz'i",
+     "file": "resources/2026-2027-fall/quiz-bist-algo-trading-challenge.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Money management",
+   "note": "8–9. hafta slaytları",
+   "exam": "final",
+   "items": [
+    {
+     "title": "W8 · Money management",
+     "file": "resources/2026-2027-fall/week_8- Money Management.pdf"
+    },
+    {
+     "title": "W9 · Money management (2)",
+     "file": "resources/2026-2027-fall/week_9- Money Management (2).pdf"
+    }
+   ]
+  },
+  {
+   "title": "Final sınavı",
    "note": "Final çalışma dersi",
+   "exam": "final",
    "items": [
     {
      "slug": "final-review",
@@ -180,6 +213,16 @@
      "lecture": "Final",
      "min": 63,
      "desc": "Nakit akışını ortak tarihe taşı, alternatifleri karşılaştır ve kararını gerekçelendir."
+    }
+   ]
+  },
+  {
+   "title": "Dönem projesi",
+   "note": "Projenin tanımı ve kuralları",
+   "items": [
+    {
+     "title": "Dönem projesi",
+     "file": "resources/2026-2027-fall/term-project-brief.pdf"
     }
    ]
   },
@@ -218,70 +261,6 @@
     {
      "title": "12 · MCP AI Agent",
      "file": "weeks/12-mcp-ai-agent.md"
-    }
-   ]
-  },
-  {
-   "title": "Slaytlar",
-   "note": "2026–2027 güz slaytları ve proje",
-   "items": [
-    {
-     "title": "W1 · BIST, Python ve MCP",
-     "file": "resources/2026-2027-fall/week-01-bist-python-mcp.pdf"
-    },
-    {
-     "title": "W2 · Agentic harness",
-     "file": "resources/2026-2027-fall/week-02-agentic-harness.pdf"
-    },
-    {
-     "title": "W3 · BIST trading strategies",
-     "file": "resources/2026-2027-fall/week-03-bist-trading-strategies.pdf"
-    },
-    {
-     "title": "W5 · Engineering economics analysis",
-     "file": "resources/2026-2027-fall/week-05-engineering-economics-analysis.pdf"
-    },
-    {
-     "title": "W5 · Engineering economics for computer engineers",
-     "file": "resources/2026-2027-fall/week-05-engineering-economics-computer-engineers.pdf"
-    },
-    {
-     "title": "W6 · Economic equivalence",
-     "file": "resources/2026-2027-fall/week-06-economic-equivalence.pdf"
-    },
-    {
-     "title": "W7 · Economic equivalence (2)",
-     "file": "resources/2026-2027-fall/week_7- Economic Equivalence (2) - Kopya.pdf"
-    },
-    {
-     "title": "W8 · Money management",
-     "file": "resources/2026-2027-fall/week_8- Money Management.pdf"
-    },
-    {
-     "title": "W9 · Money management (2)",
-     "file": "resources/2026-2027-fall/week_9- Money Management (2).pdf"
-    },
-    {
-     "title": "Dönem projesi",
-     "file": "resources/2026-2027-fall/term-project-brief.pdf"
-    }
-   ]
-  },
-  {
-   "title": "Sınav hazırlığı",
-   "note": "Vize hazırlığı ve nakit akışı notları",
-   "items": [
-    {
-     "title": "Vize hazırlığı",
-     "file": "exams/midterm-preparation.md"
-    },
-    {
-     "title": "Nakit akışı ders notları",
-     "file": "resources/2026-2027-fall/lecture-cash-flow-notes.md"
-    },
-    {
-     "title": "BIST quiz'i",
-     "file": "resources/2026-2027-fall/quiz-bist-algo-trading-challenge.pdf"
     }
    ]
   }
