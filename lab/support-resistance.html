@@ -50,7 +50,7 @@
           <p class="lead">Support ve resistance, fiyatın geçmişte tekrar tekrar tepki verdiği fiyat bölgeleridir. Bu derste onları gözle çizmeyeceksin. Hocanın yedi adımlık algorithm'ini kuracaksın: pivot high/low bul, yakın fiyatları bir tolerance ile grupla, her zone'a bir strength score ver, en güçlüleri tut. Her adımı gerçek BIST verisinde (AKBNK, ASELS, TCELL) çalıştıracaksın.</p>
           <p>Hocanın slaytları: <a href="https://github.com/AkdenizOS/CSE-481-Engineering-Economics/blob/main/resources/2026-2027-fall/week-01-bist-python-mcp.pdf" target="_blank" rel="noopener">W1</a></p>
           <p class="src">Not: Hafta 7'nin lab sayfası (Lab: Support/Resistance) repoda yok. Konu Hafta 1 slaytları (s.11–19, 25–27, 33), term project brief (§7, §8, §10, §22, §32) ve Hafta 3 slaytları (s.4, s.32) üzerinden anlatıldı. Lab sayfası paylaşılınca bu ders ona göre tamamlanmalı.</p>
-          <!-- Kaynak: resources/2026-2027-fall/week-01-bist-python-mcp.pdf s.11–19 (s.11–15 sadece görsel, render edilip okundu), s.25–27, s.33 · term-project-brief.pdf s.4–5 (§7, §8, §10), s.9 (§22), s.13 (§32) · week-03-bist-trading-strategies.pdf s.4, s.14, s.32–35 · weeks/01 ve weeks/07 · resources/2026-2027-fall/code/scenario3_technical_reversal_events_3_periods.py (detect_reversal_events) · veri: assignments/2026-2027-fall-efe-kurucay/bist-algo-trading-challenge/data/*.csv (fiyatlar 2 haneye yuvarlandı, volume bin adet). -->
+          <!-- Kaynak: resources/2026-2027-fall/week-01-bist-python-mcp.pdf s.11–19 (s.11–15 sadece görsel, render edilip okundu), s.25–27, s.33 · term-project-brief.pdf s.4–5 (§7, §8, §10), s.9 (§22), s.13 (§32) · week-03-bist-trading-strategies.pdf s.4, s.14, s.32–35 · 1. hafta planı ve 7. hafta planı · resources/2026-2027-fall/code/scenario3_technical_reversal_events_3_periods.py (detect_reversal_events) · veri: assignments/2026-2027-fall-efe-kurucay/bist-algo-trading-challenge/data/*.csv (fiyatlar 2 haneye yuvarlandı, volume bin adet). -->
         </header>
 
 <article class="lesson">
@@ -371,7 +371,7 @@ if distance &lt; tolerance:
     <button class="quiz__opt">10.58 ile; mesafe %6.8, yeni cluster açılır.<span class="why">Bu tarifte son fiyatla değil, son cluster'ın ortalamasıyla karşılaştırılır (10.565).</span></button>
   </div>
   <div class="box box--exam" data-exam="w01-practice-pivot-zones"><span class="box__label">Hafta 1 practice listesi · ödev sorusu</span>
-    <p>"Download <code>ASELS.IS</code> from 2024-01-01 and print <code>df.head()</code>" · "Detect pivot highs/lows with a 5-day window and group them into zones" (weeks/01 Practice listesinden, bu derse ait iki madde)</p>
+    <p>"Download <code>ASELS.IS</code> from 2024-01-01 and print <code>df.head()</code>" · "Detect pivot highs/lows with a 5-day window and group them into zones" (1. hafta planı Practice listesinden, bu derse ait iki madde)</p>
     <details class="hint"><summary>İpucu 1</summary><div><p>"5-day window" slayt kodunda <code>window = 5</code> demek. Pencere kaç bar? Verinin başındaki ve sonundaki kaç bar pivot olamaz?</p></div></details>
     <details class="hint"><summary>İpucu 2</summary><div><p>Pivot High'ların High'larını ve Pivot Low'ların Low'larını tek listede topla, sırala, her fiyatı son cluster'ın ortalamasıyla karşılaştır (tolerance 0.015).</p></div></details>
     <details class="reveal"><summary>Çözümü göster</summary><div>
@@ -404,8 +404,7 @@ for z in sorted(zones, key=len, reverse=True)[:3]:
       </table></div>
       <p><strong>Yorum:</strong> ASELS bu dönemde 45 TL'den 450 TL'ye çıkan güçlü bir trend yaptı. Pivot'lar çok geniş bir fiyat aralığına yayıldığı için 89 pivot'tan 47 zone çıkıyor ve çoğu zone'da 1–2 pivot var. Son kapanış 370.00; 54.56 gibi eski zone'lar bugünkü fiyat için anlamını yitirmiş. "5-day window"u toplam 5 bar diye okuyup <code>window = 2</code> alırsan 100 Pivot High, 85 Pivot Low ve 67 zone çıkar: küçük dalgalanmalar da pivot sayılır.</p>
     </div></details>
-    <p><a href="https://github.com/AkdenizOS/CSE-481-Engineering-Economics/blob/main/weeks/01-bist-100-and-yahoo-finance.md">Orijinal liste (weeks/01)</a> · <a href="https://github.com/AkdenizOS/CSE-481-Engineering-Economics/blob/main/assignments/2026-2027-fall-efe-kurucay/bist-algo-trading-challenge/data/ASELS.csv">ASELS.csv</a></p>
-    <!-- Kaynak: weeks/01-bist-100-and-yahoo-finance.md Practice. Sayılar ham CSV (yuvarlanmamış) üzerinde python ile doğrulandı. -->
+    <!-- Kaynak: 1. hafta planı Practice. Sayılar ham CSV (yuvarlanmamış) üzerinde python ile doğrulandı. -->
   </div>
 </section>
 

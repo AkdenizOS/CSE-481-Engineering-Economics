@@ -225,44 +225,6 @@
      "file": "resources/2026-2027-fall/term-project-brief.pdf"
     }
    ]
-  },
-  {
-   "title": "Haftalık notlar",
-   "note": "İçeriği yazılmış haftaların kavramları (İngilizce)",
-   "items": [
-    {
-     "title": "1 · BIST 100 and Yahoo Finance",
-     "file": "weeks/01-bist-100-and-yahoo-finance.md"
-    },
-    {
-     "title": "2 · Algorithmic Trading and the Agentic Harness",
-     "file": "weeks/02-algorithmic-trading-and-agentic-harness.md"
-    },
-    {
-     "title": "3 · Technical Indicators",
-     "file": "weeks/03-technical-indicators.md"
-    },
-    {
-     "title": "4 · Backtesting Strategies",
-     "file": "weeks/04-backtesting-strategies.md"
-    },
-    {
-     "title": "5 · Engineering Economics Concepts",
-     "file": "weeks/05-time-series-with-pandas.md"
-    },
-    {
-     "title": "9 · Engineering Economics Concepts",
-     "file": "weeks/09-engineering-economics-concepts.md"
-    },
-    {
-     "title": "10 · Fundamental Analysis and Valuation",
-     "file": "weeks/10-fundamental-analysis-and-valuation.md"
-    },
-    {
-     "title": "12 · MCP AI Agent",
-     "file": "weeks/12-mcp-ai-agent.md"
-    }
-   ]
   }
  ]
 }

@@ -23,7 +23,7 @@ W5–W6 cover costs, feasibility, simple/compound interest and economic equivale
 (single, equal and uneven flows). The [study guide](midterm-preparation.md) starts
 with these concepts and leads to factor-table practice and a timed test.
 
-Other concepts come from the [weekly slides](../weeks/) and the project's key
+Other concepts come from the [weekly slides](../resources/2026-2027-fall/) and the project's key
 distinctions: prediction ≠ profitable strategy, correlation ≠ causation, backtest ≠
 future guarantee, historical evidence ≠ investment advice, LLM confidence ≠
 statistical probability. Economics background: [syllabus topics](../syllabus-topics.md).
@@ -41,7 +41,7 @@ Use `2026-2027-final-answered-<surname>.pdf` when it is somebody's graded answer
 than a blank paper. Exam papers live here regardless of whose they are — they are
 study material, and this is where anyone preparing for an exam looks. Only work
 you produced yourself (assignments, projects, notes) goes under
-`assignments/<term>-<you>/` or your own `## Notes — <you>` section in the week files.
+`assignments/<term>-<you>/`.
 
 Once a few years have accumulated, the useful thing is to read them all and write
 down the pattern. See [CSE 435's exam analysis](https://github.com/AkdenizOS/CSE-435-Formal-Languages-and-Automata-/blob/main/exams/README.md)

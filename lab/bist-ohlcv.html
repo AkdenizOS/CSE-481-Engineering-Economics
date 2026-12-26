@@ -33,7 +33,7 @@
           <h1>BIST 100, OHLCV ve candlestick</h1>
           <p class="lead">Bu ders bütün dönemin zemini. Önce dersin ne yapmak istediğini göreceksin: fiyat tahmin etmek değil, <em>repeatable</em> bir pipeline kurmak. Sonra bu pipeline'ın ilk halkasına, veriye ineceğiz: BIST 100 hisseleri Yahoo Finance'ten nasıl iner, bir OHLCV satırı ne söyler, candlestick nasıl okunur, Close ile Adj Close neden farklıdır ve getiri nasıl hesaplanır. Bütün grafikler ve sayılar, quiz notebook'undaki gerçek BIST verisinden (AKBNK, ASELS, TUPRS, TCELL, FROTO, EREGL, 2024-01-02 → 2026-10-01) canlı hesaplanıyor.</p>
           <p>Hocanın slaytları: <a href="https://github.com/AkdenizOS/CSE-481-Engineering-Economics/blob/main/resources/2026-2027-fall/week-01-bist-python-mcp.pdf" target="_blank" rel="noopener">W1</a></p>
-          <!-- Kaynak: resources/2026-2027-fall/week-01-bist-python-mcp.pdf s.1–10 ve s.27–32 · term-project-brief.pdf §2–6, §18, §22, §33, §38–39 · README.md "Instructor's answers on Teams" · weeks/01-bist-100-and-yahoo-finance.md · quiz-bist-algo-trading-challenge.pdf · starter code scenario2/scenario3 load_stock_data · assignments/2026-2027-fall-efe-kurucay/bist-algo-trading-challenge (notebook hücre 2–3 ve data/*.csv). -->
+          <!-- Kaynak: resources/2026-2027-fall/week-01-bist-python-mcp.pdf s.1–10 ve s.27–32 · term-project-brief.pdf §2–6, §18, §22, §33, §38–39 · README.md "Instructor's answers on Teams" · 1. hafta planı · quiz-bist-algo-trading-challenge.pdf · starter code scenario2/scenario3 load_stock_data · assignments/2026-2027-fall-efe-kurucay/bist-algo-trading-challenge (notebook hücre 2–3 ve data/*.csv). -->
         </header>
 
 <article class="lesson">
@@ -283,12 +283,11 @@ pip freeze &gt; requirements.txt          # optional: record the exact versions<
       <p><strong>Why a virtual environment:</strong> "The project's packages are installed in their own folder, so they do not clash with other projects or with the system Python, and the same versions can be installed again later from <code>requirements.txt</code>. This keeps the analysis reproducible."</p>
       <p>Sürüm satırı boş bir formalite değil. Yukarıdaki tuzak kutusunda gördüğün gibi yfinance'in yeni sürümleri sütunları iki seviyeli döndürüyor; aynı kod bir sürümde çalışıp ötekinde bozulabilir.</p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-481-Engineering-Economics/blob/main/weeks/01-bist-100-and-yahoo-finance.md" target="_blank" rel="noopener">Orijinal practice listesi</a> · <a href="https://github.com/AkdenizOS/CSE-481-Engineering-Economics/blob/main/resources/2026-2027-fall/week-01-bist-python-mcp.pdf" target="_blank" rel="noopener">Week 1 slaytları (s.8)</a></p>
-    <!-- Kaynak: weeks/01-bist-100-and-yahoo-finance.md "Practice" 1. madde · week-01-bist-python-mcp.pdf s.8 (Python Setup). venv komutları ve requirements.txt satırı bizim eklememiz. -->
+    <!-- Kaynak: 1. hafta planı "Practice" 1. madde · week-01-bist-python-mcp.pdf s.8 (Python Setup). venv komutları ve requirements.txt satırı bizim eklememiz. -->
   </div>
   <div class="box box--exam" data-exam="w01-practice-asels-head">
     <span class="box__label">Week 1 practice listesi · ödev sorusu</span>
-    <p>"Download <code>ASELS.IS</code> from 2024-01-01 and print <code>df.head()</code>" (weeks/01 practice listesinden; slayt s.9'daki Example 1 ile aynı görev).</p>
+    <p>"Download <code>ASELS.IS</code> from 2024-01-01 and print <code>df.head()</code>" (1. hafta planı practice listesinden; slayt s.9'daki Example 1 ile aynı görev).</p>
     <details class="hint"><summary>İpucu 1</summary><div><p>Slayttaki kodu yaz. Sonra kendine sor: ilk satırın tarihi 2024-01-01 olabilir mi? O gün borsa açık mı?</p></div></details>
     <details class="hint"><summary>İpucu 2</summary><div><p>Çıktıda kaç satır ve hangi sütunlar olmalı? <code>auto_adjust</code>'ı açıkça yazmazsan fiyatlar hangi biçimde gelir?</p></div></details>
     <details class="reveal"><summary>Çözümü göster</summary><div>
@@ -311,7 +310,6 @@ print(df.head())</code></pre>
       </table></div>
       <p>Okuması: ilk satır 2024-01-02, çünkü 1 Ocak tatil ve satırlar sadece trading day'ler. 6 ve 7 Ocak hafta sonu, o yüzden 05'ten sonra 08 geliyor. Her satır bir gün: o günün ilk işlem fiyatı (Open), en yüksek (High), en düşük (Low) ve son işlem fiyatı (Close), işlem gören hisse adedi (Volume). <code>auto_adjust=True</code> ile indirirsen Adj Close sütunu kalkar ve dört fiyat dividend'e göre düzeltilmiş gelir: o zaman ilk satırın Close'u 46.76 olur.</p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-481-Engineering-Economics/blob/main/weeks/01-bist-100-and-yahoo-finance.md" target="_blank" rel="noopener">Orijinal practice listesi</a> · <a href="https://github.com/AkdenizOS/CSE-481-Engineering-Economics/blob/main/resources/2026-2027-fall/week-01-bist-python-mcp.pdf" target="_blank" rel="noopener">Week 1 slaytları (s.9)</a></p>
   </div>
   <div class="quiz" id="q-dl-1">
     <p class="quiz__q">Quiz penceresinin son günü 2026-10-01. Bu günü de içeren download hangisi?</p>

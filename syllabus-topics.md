@@ -3,7 +3,7 @@
 The official Akdeniz syllabus ([`resources/CSE481-syllabus.pdf`](resources/CSE481-syllabus.pdf))
 lists 14 economics topics, micro then macro, then engineering economics proper. The
 2026-2027 instructor teaches the course around BIST 100 financial analytics instead
-(see [`weeks/`](weeks/)); these topics stay here as the written-exam background and
+(see the [weekly plan](README.md#weekly-plan)); these topics stay here as the written-exam background and
 for terms that follow the official outline.
 
 The topics are two halves: **topics 1-11 are general economics** (micro then macro),

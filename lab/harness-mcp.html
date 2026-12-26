@@ -49,7 +49,7 @@
           <p class="lead">Bir AI agent'a "ASELS uygun mu?" diye sormak kolay. Zor olan, agent'ın hangi adımı ne zaman atacağını, hangi tool'u çağırabileceğini, hangi kanıtı sonuca koyabileceğini ve sonucu kimin onaylayacağını belirlemek. Bunu yapan kontrol katmanına <em>harness</em> denir. Bu derste harness'i parça parça kuracağız: state machine, MCP tool'ları, memory, evidence, risk gate ve human review.</p>
           <p>Hocanın slaytları: <a href="https://github.com/AkdenizOS/CSE-481-Engineering-Economics/blob/main/resources/2026-2027-fall/week-02-agentic-harness.pdf" target="_blank" rel="noopener">W2</a></p>
           <p class="src">Not: Week 12 (MCP AI Agent) slaytları henüz repoda yok; MCP kısmı W1 s.24–26, W2 s.15–17 ve term project brief §22 üzerinden anlatıldı. Sayfa numaraları PDF sayfa numarasıdır; W2 PDF'inde bazı slaytların altında yanlışlıkla "Week 1" yazıyor.</p>
-          <!-- Kaynak: week-02-agentic-harness.pdf s.1–21 (s.2–3 görsel slayt, render edilip okundu; s.22–24 senaryolar scenarios-fundamentals dersinde) · week-01-bist-python-mcp.pdf s.24–26, 29–31, 37 · term-project-brief.pdf §2, §3, §4, §16, §17, §20–30, §31, §33–38 · README.md "Instructor's answers on Teams" · weeks/02 ve weeks/12 · papers/ (yalnız özetler). -->
+          <!-- Kaynak: week-02-agentic-harness.pdf s.1–21 (s.2–3 görsel slayt, render edilip okundu; s.22–24 senaryolar scenarios-fundamentals dersinde) · week-01-bist-python-mcp.pdf s.24–26, 29–31, 37 · term-project-brief.pdf §2, §3, §4, §16, §17, §20–30, §31, §33–38 · README.md "Instructor's answers on Teams" · 2. hafta planı ve 12. hafta planı · papers/ (yalnız özetler). -->
         </header>
 
 <article class="lesson">
@@ -521,7 +521,6 @@
       <p>START → SELECT_UNIVERSE → LOAD_MARKET_DATA → CHECK_DATA_QUALITY → CALCULATE_TECHNICALS → RUN_SECTOR_RELATIVE_ANALYSIS → RUN_PATTERN_AND_REVERSAL_ANALYSIS → LOAD_FUNDAMENTALS → LOAD_MACRO_CONTEXT → LOAD_NEWS_AND_SPEECH_CONTEXT → BUILD_EVIDENCE → PREVIEW_STRATEGIES → RUN_BACKTEST → RISK_GATE → GENERATE_EXPLANATION → HUMAN_REVIEW → LOG_AND_CLOSE</p>
       <p>Annotate the drawing with the rules: each state exposes only a defined subset of MCP tools; the LLM must not invent new actions or skip the mandatory quality and backtest states; while Backtest = NOT RUN, no final strong conclusion is allowed; the harness remembers the current state, completed steps, available evidence and allowed tools. The shorter slide version (W2 s.12) is also accepted: START → LOAD DATA → CHECK QUALITY → CALCULATE TECHNICALS → LOAD FUNDAMENTALS → BUILD EVIDENCE → PREVIEW STRATEGY → RUN BACKTEST → RISK GATE → EXPLAIN → HUMAN REVIEW → CLOSE.</p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-481-Engineering-Economics/blob/main/weeks/02-algorithmic-trading-and-agentic-harness.md">Orijinal liste (weeks/02)</a></p>
   </div>
   <div class="box box--exam" data-exam="w02-practice-thyao-tools"><span class="box__label">Hafta 2 practice listesi · ödev sorusu</span>
     <p><em>"For 'Is THYAO a catch-up candidate?', list which tool each state calls."</em></p>
@@ -550,7 +549,6 @@
       </table></div>
       <p>The per-state lists are a reasonable design, not given verbatim in the slides; what the grader checks is that every numerical claim comes from a tool and that quality, backtest and gate states are not skipped.</p>
     </div></details>
-    <p class="src"><a href="https://github.com/AkdenizOS/CSE-481-Engineering-Economics/blob/main/weeks/02-algorithmic-trading-and-agentic-harness.md">Orijinal liste (weeks/02)</a></p>
   </div>
   <div class="quiz" id="q-fsm-1">
     <p class="quiz__q">Brief §23'te RUN_BACKTEST'ten hemen sonra hangi state gelir?</p>
@@ -867,7 +865,7 @@
       <li><strong>Harness-G</strong> (Hou et al., arXiv 2607.27652): search agent'larda serbest metin sorgu üretimini <em>finite action selection</em>'a çeviriyor; menüyü environment kuruyor, retrieval state'ini izliyor, her seçimi doğrulayıp çalıştırıyor. §17'deki finite action space ve state başına izinli tool fikrinin bir benzeri.</li>
     </ul>
   </div>
-  <p class="src">Not: Bu üç makale weeks/02'de "Reading" olarak listeli; sınavda sorulup sorulmayacağı belli değil. Yukarıdaki özetler makalelerin abstract ve girişlerinden.</p>
+  <p class="src">Not: Bu üç makale 2. hafta planında "Reading" olarak listeli; sınavda sorulup sorulmayacağı belli değil. Yukarıdaki özetler makalelerin abstract ve girişlerinden.</p>
   <!-- Kaynak: term-project-brief.pdf §29, §30, §31, §34, §36, §37, §38 · README.md "Instructor's answers on Teams" (Model for the harness experiments) · papers/meta-harness-2603.28052.pdf (abstract, introduction ilk paragraf) · papers/code-as-agent-harness-2605.18747.pdf (abstract) · papers/harness-g-2607.27652.pdf (abstract). -->
   <div class="box box--trap">
     <span class="box__label">Tuzaklar</span>

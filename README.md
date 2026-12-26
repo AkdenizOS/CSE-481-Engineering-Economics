@@ -104,27 +104,27 @@ about it are taken in class only; none are accepted after the class.
 Weekly topics and links to the instructor material.
 See the [resource guide](resources/2026-2027-fall/README.md) for the slides.
 
-| # | Topic | Note |
-|---|-------|------|
-| 1 | BIST 100 and Yahoo Finance | [weeks/01](weeks/01-bist-100-and-yahoo-finance.md) |
-| 2 | Algorithmic Trading and the Agentic Harness | [weeks/02](weeks/02-algorithmic-trading-and-agentic-harness.md) |
-| 3 | Technical Indicators | [weeks/03](weeks/03-technical-indicators.md) |
-| 4 | Backtesting Strategies | [weeks/04](weeks/04-backtesting-strategies.md) |
-| 5 | Engineering Economics Concepts and Computer Engineering Examples | [weeks/05](weeks/05-time-series-with-pandas.md) |
-| 6 | Economic Equivalence | [weeks/06](weeks/06-lab-bist-data.md) |
-| 7 | Lab: Support and Resistance | [weeks/07](weeks/07-lab-support-and-resistance.md) |
-| 8 | Midterm | [weeks/08](weeks/08-midterm.md) |
-| 9 | Engineering Economics Concepts | [weeks/09](weeks/09-engineering-economics-concepts.md) |
-| 10 | Fundamental Analysis and Valuation | [weeks/10](weeks/10-fundamental-analysis-and-valuation.md) |
-| 11 | Money Management | [weeks/11](weeks/11-money-management.md) |
-| 12 | MCP AI Agent | [weeks/12](weeks/12-mcp-ai-agent.md) |
-| 13 | Project Presentations I | [weeks/13](weeks/13-project-presentations-i.md) |
-| 14 | Project Presentations II | [weeks/14](weeks/14-project-presentations-ii.md) |
+| # | Topic |
+|---|-------|
+| 1 | BIST 100 and Yahoo Finance |
+| 2 | Algorithmic Trading and the Agentic Harness |
+| 3 | Technical Indicators |
+| 4 | Backtesting Strategies |
+| 5 | Engineering Economics Concepts and Computer Engineering Examples |
+| 6 | Economic Equivalence |
+| 7 | Lab: Support and Resistance |
+| 8 | Midterm |
+| 9 | Engineering Economics Concepts |
+| 10 | Fundamental Analysis and Valuation |
+| 11 | Money Management |
+| 12 | MCP AI Agent |
+| 13 | Project Presentations I |
+| 14 | Project Presentations II |
 
 ## How to study with this repository
 
-**1. Open the week you are on** in [`weeks/`](weeks/): goals, key concepts from the
-slides, readings, and a practice list with the code to run.
+**1. Open the lesson you are on** in the [lab](https://akdenizos.org/lab/cse-481/): concepts from the slides, worked
+examples and practice questions.
 
 **2. Practise the examples.** For economics, draw the timeline, choose the factor
 and calculate using the table. For financial analytics, use Python —
@@ -138,7 +138,7 @@ the slide examples.
 costs, interest and equivalence. For wider economics background, the official topics are in
 [`syllabus-topics.md`](syllabus-topics.md) with book links at the exact page.
 
-**5. Write under your own `## Notes — <Name> (<term>)` section** at the bottom of each week note — see [Taking notes](#taking-notes).
+**5. Keep your notes in your own folder** — see [Taking notes](#taking-notes).
 
 ## Books
 
@@ -167,7 +167,6 @@ Statistics: [TÜİK](https://www.tuik.gov.tr/), [Eurostat](https://ec.europa.eu/
 README.md        This page
 course-info.md   Resource map (books, syllabus topic → chapter), Turkish ↔ English glossary
 syllabus-topics.md  The official syllabus's 14 economics topics, with book links
-weeks/NN-*.md    One file per week: the shared plan on top, everyone's notes below
 exams/           Past papers (none collected yet) and how to add one
 resources/       Syllabus PDF, books/, 2026-2027-fall/ (slides, project brief, quiz brief, papers/, code/)
 assignments/     Term projects and other own work — including a previous student's project
@@ -175,9 +174,9 @@ assignments/     Term projects and other own work — including a previous stude
 
 ## Taking notes
 
-Open the week, scroll to the bottom, write under your own heading:
+Keep your notes in `assignments/<term>-<you>/`, one file per week, and never edit
+someone else's folder.
 
-```markdown
 ## Notes — <Name> (<term>)
 ### Lecture
 ### Code
@@ -192,21 +191,19 @@ different sections merge in git without conflicts.
 
 | What | Who edits it | When |
 |------|-------------|------|
-| Top of `weeks/NN-*.md` and `syllabus-topics.md` | **anyone** | Only when the course itself changes — a new topic, a better reading, a correction. |
-| `## Notes — <you>` in a week file | **only you** | Every week. This is your notebook. |
+| `syllabus-topics.md` | **anyone** | Only when the course itself changes — a new topic, a better reading, a correction. |
 | `course-info.md`, `exams/README.md` | **anyone** | When you learn something durable: a new exam pattern, a better source. |
 | `assignments/<term>-<you>/` | **only you** | Your assignments, projects, submissions. |
 | `resources/<term>/` | **anyone in that term** | Slides, syllabus and lab sheets the instructor issued. |
 | `exams/` | **anyone** | When you get hold of a new paper — blank or answered. Put the writer's surname in the filename (`2026-2027-final-answered-<surname>.pdf`). Exam papers never go under `assignments/`. |
 
 Two students in different years never touch the same file except to improve the
-shared plan — which is the point.
+shared pages — which is the point.
 
 ## Contributing
 
-Add your term to the table below with the instructor and dates, write your notes in
-the week files, and put your project under `assignments/<term>-<you>/`. Keep the
-shared plan in `weeks/` and `course-info.md` general.
+Add your term to the table below with the instructor and dates, and put your
+notes and project under `assignments/<term>-<you>/`. Keep `course-info.md` general.
 Use a lowercase, hyphenated name in folder names — `efe-kurucay`, not `Efe Kuruçay`.
 
 Previous students' work is here as **reference**, not to hand in.
@@ -215,7 +212,7 @@ Previous students' work is here as **reference**, not to hand in.
 
 | Term | Instructor | Schedule | Midterm | Final | Notes |
 |------|-----------|----------|---------|-------|-------|
-| Fall 2026-2027 | Dr. Alper Özcan | TBD | Week 8 | TBD | Slides, project brief, papers and starter code in [`resources/2026-2027-fall/`](resources/2026-2027-fall/); project due Nov 24, 2026; Efe — in every week file |
+| Fall 2026-2027 | Dr. Alper Özcan | TBD | Week 8 | TBD | Slides, project brief, papers and starter code in [`resources/2026-2027-fall/`](resources/2026-2027-fall/); project due Nov 24, 2026; [Lab lessons](https://akdenizos.org/lab/cse-481/) |
 | Undated | — | — | — | — | A completed term project by a previous student: [`assignments/undated-term-project/`](assignments/undated-term-project/) |
 
 Grading in Fall 2026-2027: Midterm 20% · Quiz 10% · Project 30% · Final 40%.
