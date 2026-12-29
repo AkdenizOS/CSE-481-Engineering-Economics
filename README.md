@@ -13,7 +13,7 @@ The 2026-2027 course is **BIST 100 financial analytics with Python and MCP AI
 agents**: market data → indicators → support/resistance → backtest → AI agent. The
 **Weeks 5–6 cover engineering economics and economic equivalence:** feasibility,
 costs, interest and cash-flow comparison. Start with the
-[beginner cash-flow path](https://akdenizos.org/lab/cse-481/cash-flow-path.html)
+[beginner cash-flow path](https://akdenizos.org/lec/cse-481/?konu=cash-flow-path)
 and [midterm study guide](exams/midterm-preparation.md). The
 official syllabus's economics topics are kept in
 [`syllabus-topics.md`](syllabus-topics.md) as written-exam background.
@@ -123,7 +123,7 @@ See the [resource guide](resources/2026-2027-fall/README.md) for the slides.
 
 ## How to study with this repository
 
-**1. Open the lesson you are on** in the [lab](https://akdenizos.org/lab/cse-481/): concepts from the slides, worked
+**1. Open the lesson you are on** in the [lab](https://akdenizos.org/lec/cse-481/): concepts from the slides, worked
 examples and practice questions.
 
 **2. Practise the examples.** For economics, draw the timeline, choose the factor
@@ -134,7 +134,7 @@ the slide examples.
 **3. Start the project early** — it is 30%, more than the midterm, and due November 24.
 
 **4. For the midterm**, use the [study guide](exams/midterm-preparation.md) and
-[Lab review](https://akdenizos.org/lab/cse-481/midterm-review.html), including W5–W6
+[Lab review](https://akdenizos.org/lec/cse-481/?konu=midterm-review), including W5–W6
 costs, interest and equivalence. For wider economics background, the official topics are in
 [`syllabus-topics.md`](syllabus-topics.md) with book links at the exact page.
 
@@ -212,7 +212,7 @@ Previous students' work is here as **reference**, not to hand in.
 
 | Term | Instructor | Schedule | Midterm | Final | Notes |
 |------|-----------|----------|---------|-------|-------|
-| Fall 2026-2027 | Dr. Alper Özcan | TBD | Week 8 | TBD | Slides, project brief, papers and starter code in [`resources/2026-2027-fall/`](resources/2026-2027-fall/); project due Nov 24, 2026; [Lab lessons](https://akdenizos.org/lab/cse-481/) |
+| Fall 2026-2027 | Dr. Alper Özcan | TBD | Week 8 | TBD | Slides, project brief, papers and starter code in [`resources/2026-2027-fall/`](resources/2026-2027-fall/); project due Nov 24, 2026; [Lab lessons](https://akdenizos.org/lec/cse-481/) |
 | Undated | — | — | — | — | A completed term project by a previous student: [`assignments/undated-term-project/`](assignments/undated-term-project/) |
 
 Grading in Fall 2026-2027: Midterm 20% · Quiz 10% · Project 30% · Final 40%.

@@ -1,0 +1,13 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/questions.schema.json",
+ "version": 2,
+ "papers": [
+  {
+   "id": "midterm-preparation",
+   "title": "midterm preparation",
+   "exam": "vize",
+   "file": "exams/archive/midterm-preparation.md"
+  }
+ ],
+ "questions": []
+}

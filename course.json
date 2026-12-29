@@ -1,17 +1,21 @@
 {
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/course.schema.json",
+ "version": 2,
+ "code": "CSE 481",
+ "slug": "cse-481",
+ "repo": "CSE-481-Engineering-Economics",
+ "title": "Engineering Economics",
+ "program": "cse",
+ "year": 4,
  "lead": "Nakit akışından backtest'e: etkileşimli dersler, slaytlar ve vize hazırlığı.",
- "start": {
-  "title": "İlk dersten başla",
-  "page": "?konu=cash-flow-path"
- },
  "parts": [
   {
    "title": "Veri ve göstergeler",
-   "note": "OHLCV, support/resistance ve teknik göstergeler",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "bist-ohlcv",
+     "file": "lessons/bist-ohlcv.html",
      "title": "BIST 100, OHLCV ve candlestick",
      "lecture": "W1",
      "min": 57,
@@ -22,7 +26,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "support-resistance",
+     "file": "lessons/support-resistance.html",
      "title": "Support ve resistance",
      "lecture": "W1",
      "min": 50,
@@ -32,7 +38,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "indicators-core",
+     "file": "lessons/indicators-core.html",
      "title": "Teknik göstergeler I: SMA, EMA, RSI, MACD, volume",
      "lecture": "W1 + W3",
      "min": 50,
@@ -42,7 +50,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "indicators-volatility-trend",
+     "file": "lessons/indicators-volatility-trend.html",
      "title": "Teknik göstergeler II: Bollinger, ATR, KAMA, Supertrend, Ichimoku",
      "lecture": "W3",
      "min": 51,
@@ -51,15 +61,17 @@
       "Proje brief"
      ]
     }
-   ]
+   ],
+   "note": "OHLCV, support/resistance ve teknik göstergeler",
+   "exam": "vize"
   },
   {
    "title": "Strateji ve backtest",
-   "note": "Sinyal, stop, dört strateji ve time series",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "rules-backtest",
+     "file": "lessons/rules-backtest.html",
      "title": "Kuraldan sinyale, sinyalden backtest'e",
      "lecture": "W1 + W4",
      "min": 58,
@@ -70,7 +82,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "trade-management",
+     "file": "lessons/trade-management.html",
      "title": "Trade management: stop, R ve trailing stop",
      "lecture": "W3",
      "min": 61,
@@ -81,7 +95,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "four-strategies",
+     "file": "lessons/four-strategies.html",
      "title": "Dört strateji, tek çerçeve",
      "lecture": "W3",
      "min": 63,
@@ -91,7 +107,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "time-series-patterns",
+     "file": "lessons/time-series-patterns.html",
      "title": "Pandas ile time series ve weekday pattern'leri",
      "lecture": "W5–W6",
      "min": 62,
@@ -100,15 +118,17 @@
       "Scenario 2"
      ]
     }
-   ]
+   ],
+   "note": "Sinyal, stop, dört strateji ve time series",
+   "exam": "vize"
   },
   {
    "title": "Agent ve araştırma",
-   "note": "Agentic harness, MCP ve araştırma senaryoları",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "harness-mcp",
+     "file": "lessons/harness-mcp.html",
      "title": "Agentic harness ve MCP",
      "lecture": "W2",
      "min": 53,
@@ -118,7 +138,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "scenarios-fundamentals",
+     "file": "lessons/scenarios-fundamentals.html",
      "title": "Dört araştırma senaryosu ve fundamentals",
      "lecture": "W1–W2",
      "min": 55,
@@ -127,15 +149,17 @@
       "Proje brief"
      ]
     }
-   ]
+   ],
+   "note": "Agentic harness, MCP ve araştırma senaryoları",
+   "exam": "vize"
   },
   {
    "title": "Mühendislik ekonomisi",
-   "note": "Nakit akışı, faiz tablosu, NPV ve IRR",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "cash-flow-path",
+     "file": "lessons/cash-flow-path.html",
      "title": "Sıfırdan: nakit akışı, faiz tablosu ve senaryo çözümü",
      "lecture": "W6 · ders kaydı",
      "min": 58,
@@ -146,7 +170,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "engineering-economics-tvm",
+     "file": "lessons/engineering-economics-tvm.html",
      "title": "Engineering economics: time value of money, NPV, IRR",
      "lecture": "W5–W6 + kitap",
      "min": 67,
@@ -157,18 +183,21 @@
      ]
     },
     {
-     "title": "Nakit akışı ders notları",
-     "file": "resources/2026-2027-fall/lecture-cash-flow-notes.md"
+     "kind": "note",
+     "file": "resources/2026-2027-fall/lecture-cash-flow-notes.md",
+     "title": "Nakit akışı ders notları"
     }
-   ]
+   ],
+   "note": "Nakit akışı, faiz tablosu, NPV ve IRR",
+   "exam": "vize"
   },
   {
    "title": "Vize sınavı",
-   "note": "Vize provası, çalışma rehberi ve quiz",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "midterm-review",
+     "file": "lessons/midterm-review.html",
      "title": "Vize provası: 7 soru, 40 dakika ve faiz tablosu",
      "lecture": "W5–W6 + ek tekrar",
      "min": 120,
@@ -178,53 +207,90 @@
      ]
     },
     {
-     "title": "Vize hazırlığı",
-     "file": "exams/midterm-preparation.md"
+     "kind": "note",
+     "file": "exams/archive/midterm-preparation.md",
+     "title": "Vize hazırlığı"
     },
     {
-     "title": "BIST quiz'i",
-     "file": "resources/2026-2027-fall/quiz-bist-algo-trading-challenge.pdf"
+     "kind": "file",
+     "file": "resources/2026-2027-fall/quiz-bist-algo-trading-challenge.pdf",
+     "title": "BIST quiz'i"
     }
-   ]
+   ],
+   "note": "Vize provası, çalışma rehberi ve quiz",
+   "exam": "vize"
   },
   {
    "title": "Money management",
-   "note": "8–9. hafta slaytları",
-   "exam": "final",
    "items": [
     {
-     "title": "W8 · Money management",
-     "file": "resources/2026-2027-fall/week_8- Money Management.pdf"
+     "kind": "file",
+     "file": "resources/2026-2027-fall/week_8- Money Management.pdf",
+     "title": "W8 · Money management"
     },
     {
-     "title": "W9 · Money management (2)",
-     "file": "resources/2026-2027-fall/week_9- Money Management (2).pdf"
+     "kind": "file",
+     "file": "resources/2026-2027-fall/week_9- Money Management (2).pdf",
+     "title": "W9 · Money management (2)"
     }
-   ]
+   ],
+   "note": "8–9. hafta slaytları",
+   "exam": "final"
   },
   {
    "title": "Final sınavı",
-   "note": "Final çalışma dersi",
-   "exam": "final",
    "items": [
     {
+     "kind": "lesson",
      "slug": "final-review",
+     "file": "lessons/final-review.html",
      "title": "Final çalışma dersi",
      "lecture": "Final",
      "min": 63,
      "desc": "Nakit akışını ortak tarihe taşı, alternatifleri karşılaştır ve kararını gerekçelendir."
     }
-   ]
+   ],
+   "note": "Final çalışma dersi",
+   "exam": "final"
   },
   {
    "title": "Dönem projesi",
-   "note": "Projenin tanımı ve kuralları",
    "items": [
     {
-     "title": "Dönem projesi",
-     "file": "resources/2026-2027-fall/term-project-brief.pdf"
+     "kind": "file",
+     "file": "resources/2026-2027-fall/term-project-brief.pdf",
+     "title": "Dönem projesi"
+    }
+   ],
+   "note": "Projenin tanımı ve kuralları"
+  },
+  {
+   "id": "syllabus-notlari",
+   "title": "Resmî izlence notları",
+   "note": "Resmî CSE 481 izlencesindeki 14 iktisat ve mühendislik ekonomisi başlığı",
+   "items": [
+    {
+     "kind": "note",
+     "file": "lessons/syllabus-topics.md",
+     "title": "Resmî izlence konuları (14 başlık)"
+    }
+   ]
+  },
+  {
+   "id": "sinav-arsivi",
+   "title": "Sınav arşivi & çıkmışlar",
+   "note": "Kırpılmış çıkmış sorular ve ham sınav PDF arşivi",
+   "items": [
+    {
+     "kind": "questions",
+     "title": "Soru bankası ve sınav arşivi"
     }
    ]
   }
- ]
+ ],
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=cash-flow-path"
+ },
+ "questions": "exams/questions.json"
 }
